@@ -29,6 +29,26 @@ Data Cleaning
 • Checked duplicate records.
 • Inspected dataset structure.
 
+
 Project Status
 
-Work in Progress 🚧
+Data analysis and visualizations completed.
+Final project review and GitHub update pending.
+
+Visualizations
+
+- Content Type Distribution
+- Release Year Trend
+- Country-wise Content Analysis
+- Genre Distribution
+- Content Rating Analysis
+- Monthly Content Addition Trend
+- Director Analysis
+- Actor Analysis
+- Year-wise Content Analysis
+
+Conclusion
+
+This project helped me analyze Netflix Movies and TV Shows data using Python.
+It provides insights into content distribution, popular genres,
+release trends, and country-wise content production.
