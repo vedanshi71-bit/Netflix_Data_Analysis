@@ -52,3 +52,14 @@ Conclusion
 This project helped me analyze Netflix Movies and TV Shows data using Python.
 It provides insights into content distribution, popular genres,
 release trends, and country-wise content production.
+
+## Data visualization
+![Top Genres](charts/top_10_genres.png)
+
+![Content Type](charts/content_type.png)
+
+![Release Year](charts/release_year.png)
+
+git add .
+git commit -m "Add project visualizations to README"
+git push origin main
