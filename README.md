@@ -1,6 +1,6 @@
 Netflix Data Analysis 
 
-project Overview
+Project Overview
 
 This project analysis Netflix Movie and TV Shows data using Python to identify content trends and patterns.
 
@@ -32,8 +32,7 @@ Data Cleaning
 
 Project Status
 
-Data analysis and visualizations completed.
-Final project review and GitHub update pending.
+Project completed successfully, including data cleaning, exploratory data analysis, and data visualization.
 
 Visualizations
 
